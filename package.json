@@ -1,0 +1,40 @@
+{
+  "name": "aisles-ecommerce",
+  "version": "1.0.5",
+  "description": "Aisles Ecommerce CLI and JavaScript client: online products with full specs and price history, from aislesecommerce.com. Read-only, no key.",
+  "homepage": "https://aislesecommerce.com/developers",
+  "license": "MIT",
+  "author": "Aisles Ecommerce (https://aislesecommerce.com)",
+  "keywords": [
+    "aisles-ecommerce",
+    "aisles",
+    "aisles-inventory",
+    "cli",
+    "sdk",
+    "in-stock",
+    "shopping"
+  ],
+  "type": "commonjs",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "aisles-ecommerce": "bin/aisles.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bugs": {
+    "url": "https://github.com/aislesinventory/aisles-ecommerce/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aislesinventory/aisles-ecommerce.git"
+  }
+}

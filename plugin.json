@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aisles-ecommerce",
+  "version": "1.0.5",
+  "description": "Aisles Ecommerce: online products with full specs and price history, through the site's MCP server (https://aislesecommerce.com/mcp) and the aisles-ecommerce CLI. Read-only, no key.",
+  "author": {
+    "name": "Aisles Inc.",
+    "url": "https://aislesecommerce.com"
+  },
+  "homepage": "https://aislesecommerce.com/developers",
+  "repository": "https://github.com/aislesinventory/aisles-ecommerce",
+  "license": "MIT",
+  "keywords": [
+    "aisles-ecommerce",
+    "aisles",
+    "in-stock",
+    "shopping",
+    "mcp"
+  ]
+}
